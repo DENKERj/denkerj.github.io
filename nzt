@@ -1,0 +1,10 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width">
+<title>T4</title>
+<h1 id="r">checking…</h1>
+<script>
+  var t = typeof window.nezhaJSBridge;
+  document.getElementById('r').textContent = 'nezhaJSBridge: ' + t + ' | origin: ' + location.origin;
+  document.title = 'T4 ' + t;
+  console.log('T4 nezhaJSBridge typeof =', t);
+</script>
